@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="forms\FrmCategoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="forms\FrmMarca.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="forms\FrmMenuPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="forms\FrmProductos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="forms\FrmUnidades.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
